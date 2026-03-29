@@ -1,0 +1,28 @@
+[2026-03-29 19:03:56] [WARN] Model file header mismatch for 'models/trained_model.bin'. Using defaults.
+[2026-03-29 19:03:56] [WARN] Model file header mismatch for 'models/trained_model.bin'. Using defaults.
+[2026-03-29 19:03:56] [WARN] Model could not be loaded from disk, continuing with defaults.
+[2026-03-29 19:03:56] [INFO] Model persisted at 'models/trained_model.bin'.
+[2026-03-29 19:03:56] [INFO] Frontend mounted at '/'.
+[2026-03-29 19:03:56] [INFO] Starting server at http://127.0.0.1:8080
+[2026-03-29 19:19:58] [INFO] Model loaded from 'models/trained_model.bin'.
+[2026-03-29 19:19:58] [INFO] Model loaded from 'models/trained_model.bin'.
+[2026-03-29 19:19:58] [INFO] Frontend mounted at '/'.
+[2026-03-29 19:19:58] [INFO] Starting server at http://127.0.0.1:8080
+[2026-03-29 19:20:28] [INFO] POST /predict from 127.0.0.1 | mode=adaptive | text='Happy'
+[2026-03-29 19:20:40] [INFO] POST /predict from 127.0.0.1 | mode=live | text='Happy'
+[2026-03-29 19:20:41] [INFO] POST /predict from 127.0.0.1 | mode=live | text='Happy'
+[2026-03-29 19:20:55] [INFO] POST /predict from 127.0.0.1 | mode=live | text='sad'
+[2026-03-29 19:20:58] [INFO] POST /predict from 127.0.0.1 | mode=live | text='sad'
+[2026-03-29 19:21:01] [INFO] POST /predict from 127.0.0.1 | mode=live | text='sad'
+[2026-03-29 19:21:17] [INFO] POST /predict from 127.0.0.1 | mode=live | text='excited'
+[2026-03-29 19:21:19] [INFO] POST /predict from 127.0.0.1 | mode=live | text='excited'
+[2026-03-29 19:21:22] [INFO] POST /predict from 127.0.0.1 | mode=live | text='excited'
+[2026-03-29 19:21:24] [INFO] POST /predict from 127.0.0.1 | mode=live | text='excited'
+[2026-03-29 19:21:26] [INFO] POST /predict from 127.0.0.1 | mode=live | text='excited'
+[2026-03-29 19:21:28] [INFO] POST /predict from 127.0.0.1 | mode=live | text='excited'
+[2026-03-29 19:21:35] [INFO] POST /predict from 127.0.0.1 | mode=live | text='excited'
+[2026-03-29 19:21:43] [INFO] POST /predict from 127.0.0.1 | mode=live | text='excited'
+[2026-03-29 19:21:54] [INFO] POST /predict from 127.0.0.1 | mode=live | text='royal'
+[2026-03-29 19:21:58] [INFO] POST /predict from 127.0.0.1 | mode=live | text='royal'
+[2026-03-29 19:22:00] [INFO] POST /predict from 127.0.0.1 | mode=live | text='royal'
+[2026-03-29 19:22:01] [INFO] POST /predict from 127.0.0.1 | mode=live | text='royal'

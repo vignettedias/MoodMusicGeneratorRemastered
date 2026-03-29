@@ -1,0 +1,66 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Mood Music Generator</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="panel">
+        <h1>AI-Based Mood Music Generator</h1>
+        <p>
+          Enter how you feel, choose a generation mode, and get a mood prediction with song recommendations and MIDI arrangement hints.
+        </p>
+
+        <form id="predict-form">
+          <label for="text">How are you feeling?</label>
+          <textarea id="text" name="text" rows="4" placeholder="e.g., I feel calm but slightly dreamy tonight" required></textarea>
+
+          <label for="mode">Generation mode</label>
+          <select id="mode" name="mode">
+            <option value="adaptive">Adaptive</option>
+            <option value="studio">Studio</option>
+            <option value="live">Live (RtMidi)</option>
+            <option value="generative">Generative</option>
+          </select>
+
+          <label class="checkbox">
+            <input id="play-live" type="checkbox" />
+            Request live MIDI playback via RtMidi
+          </label>
+
+          <button type="submit">Predict Mood</button>
+        </form>
+      </section>
+
+      <section class="panel" id="result-panel" hidden>
+        <h2>Prediction</h2>
+        <p><strong>Mood:</strong> <span id="mood"></span></p>
+        <p><strong>Confidence:</strong> <span id="confidence"></span></p>
+        <p><strong>Mode:</strong> <span id="mode-output"></span></p>
+
+        <h3>Recommended Songs</h3>
+        <ul id="songs"></ul>
+
+        <h3>Arrangement</h3>
+        <p><strong>Tempo:</strong> <span id="tempo"></span> BPM</p>
+        <p><strong>Scale:</strong> <span id="scale"></span></p>
+        <p><strong>Instrument:</strong> <span id="instrument"></span></p>
+        <p><strong>MIDI Events:</strong> <span id="event-count"></span></p>
+
+        <h3>Playback</h3>
+        <p id="playback-message"></p>
+      </section>
+
+      <section class="panel error" id="error-panel" hidden>
+        <h2>Error</h2>
+        <p id="error-text"></p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
