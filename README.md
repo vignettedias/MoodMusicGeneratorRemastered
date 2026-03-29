@@ -7,7 +7,7 @@ A production-ready C++17 project that detects user mood from text, maps it to mu
 ## 🚀 Features
 
 - Mood detection from text using a lightweight keyword-weight classifier
-- Mood-to-song recommendation engine with explainable rationale
+- Mood-to-Music recommendation engine with explainable rationale
 - Dynamic MIDI arrangement generation with Markov-style note transitions
 - Multiple generation modes: `studio`, `live`, `adaptive`, `generative`
 - Optional real-time MIDI output via RtMidi
@@ -86,7 +86,7 @@ cmake --build . --config Release
 ./build/mood_music_app --server --host 0.0.0.0 --port 8080
 ```
 
-Then open: [http://localhost:8080](http://localhost:8080)
+Then open: Your Particular Local Host
 
 ### CLI Prediction Example
 
